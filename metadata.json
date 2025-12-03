@@ -1,0 +1,5 @@
+{
+  "name": "ProdTrack Sheets",
+  "description": "A production tracking PWA that logs operator times and output directly to Google Sheets.",
+  "requestFramePermissions": []
+}
